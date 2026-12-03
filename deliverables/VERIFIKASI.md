@@ -29,3 +29,12 @@ Belum dilakukan: pengujian Android/iPhone fisik, hasil cetak fisik, profil dalam
 ## Penyelarasan warna
 
 Seluruh warna maroon/merah pada CSS aktif, hover, fokus, kategori, metadata browser, dan poster QR diganti palet netral. QR dibuat ulang dengan warna charcoal tanpa mengubah URL. Katalog/filter/detail dan tautan Shopee diuji ulang; PDF A5 diperbarui.
+
+## Pembaruan tampilan publik
+
+- Label draf/presentasi tidak ditemukan dalam teks tampilan beranda dan menu.
+- Delapan halaman pada empat lebar layar lulus pemeriksaan ulang.
+- Pencarian kosong: pesan informatif dan tombol reset mengembalikan 24 pilihan; fokus kembali ke pencarian.
+- Navigasi HP memiliki tiga tautan dan menyorot halaman aktif. Dropdown kategori ganda disembunyikan; kategori tersedia lewat tombol.
+- Header sticky dan FAQ native details berfungsi.
+- PDF QR diperbarui untuk menghapus catatan draf cetak.

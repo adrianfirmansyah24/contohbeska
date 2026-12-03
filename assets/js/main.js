@@ -24,6 +24,9 @@ document.addEventListener('click', event => {
 });
 const mobileQuery = window.matchMedia('(max-width: 820px)');
 mobileQuery.addEventListener('change', closeNavigation);
+document.querySelectorAll('.mobile-nav-link').forEach(link => {
+  if (new URL(link.href).pathname === location.pathname) link.setAttribute('aria-current', 'page');
+});
 window.Beska = {
   // Only explicit, supported destinations can become outgoing links.
   safeUrl(value, type) {

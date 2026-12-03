@@ -1,6 +1,6 @@
 # Beskabean Coffee Roasters
 
-Website presentasi statis dengan HTML, CSS, dan JavaScript. Tema off-white dan hitam mengikuti referensi wordmark terbaru pengguna, dengan abu hangat sebagai aksen. Hanya identitas Beskabean yang ditampilkan. Tidak ada framework, database, login, checkout, chatbot, atau analitik.
+Website statis dengan HTML, CSS, dan JavaScript. Tema off-white dan hitam mengikuti referensi wordmark terbaru pengguna, dengan abu hangat sebagai aksen. Hanya identitas Beskabean yang ditampilkan. Tidak ada framework, database, login, checkout, chatbot, atau analitik.
 
 ## Buka website
 
@@ -59,7 +59,7 @@ Data berada di `data/`. `site.json` memuat kontak/konfigurasi publik sebagai cat
 
 `branches.json`: cabang hanya dirender jika `publicationStatus` adalah `published`, ID aman, nama/alamat terisi, `verifiedAt` terisi, dan host Maps diizinkan. Isi tanggal verifikasi nyata. Jangan menebak jam atau nomor kontak. Perbarui juga fallback HTML pada halaman cabang dan ulasan supaya tautan penting tetap ada saat JavaScript/JSON gagal. Jika menambah cabang kedua, ubah tautan utama di HTML ke `/ulasan/` untuk pemilih cabang; saat hanya satu cabang, tombol langsung ke Google.
 
-`menu.json` dan `beans.json` masih kosong karena data resmi belum diberikan. Draf presentasi memakai `demo-menu.json` (24 contoh menu) dan `demo-beans.json` (6 inspirasi profil rasa). Keduanya ditandai sebagai contoh, tanpa harga dan klaim ketersediaan. Halaman katalog hanya memuat data demo bila tidak ada produk resmi dan atribut `data-preview="true"` aktif. Sebelum publikasi final, ganti contoh dengan data resmi, hapus mode preview dan fallback contoh di HTML, serta perbarui empat contoh pilihan di beranda. Masukkan hanya produk yang disetujui. Contoh skema berikut dokumentasi internal, **bukan produk Beskabean yang aktif**:
+`menu.json` dan `beans.json` masih kosong karena data resmi belum diberikan. Panduan pengenalan minuman memakai `demo-menu.json` (24 jenis minuman/teman kopi) dan `demo-beans.json` (6 profil rasa). Keduanya ditampilkan sebagai panduan umum, tanpa harga atau klaim bahwa semua pilihan tersedia di Beskabean. Halaman katalog hanya memuat data demo bila tidak ada produk resmi dan atribut `data-preview="true"` aktif. Untuk mengubah panduan menjadi katalog Beskabean resmi, isi data produk yang telah disetujui lalu perbarui fallback HTML dan pilihan di beranda. Masukkan hanya produk yang disetujui. Contoh skema berikut dokumentasi internal, **bukan produk Beskabean yang aktif**:
 
 ```json
 {
@@ -131,3 +131,9 @@ Konfigurasi diperiksa terhadap dokumentasi resmi: https://vercel.com/docs/builds
 `.vercelignore` mengecualikan utilitas Python, launcher Mac, dokumentasi internal, ZIP, dan tangkapan layar dari hosting. QR PNG/SVG/PDF tetap disertakan.
 
 Tema terakhir memakai hitam/charcoal, abu hangat, dan off-white, termasuk hover, fokus keyboard, kategori aktif, warna browser, dan lembar QR. Tidak ada maroon pada UI.
+
+## Pembaruan kemudahan penggunaan
+
+Label draf/presentasi dihapus dari halaman publik. Konten yang belum dikonfirmasi sebagai produk Beskabean dijelaskan sebagai panduan jenis minuman dan karakter rasa, dengan tautan untuk menanyakan menu aktual. Tidak ada harga yang dikarang. Header tetap terlihat saat menggulir; navigasi bawah HP memuat Menu, Lokasi, dan Ulasan Google. Beranda menyediakan empat akses cepat dan FAQ. Pencarian memakai satu kontrol kategori, mendukung tautan pencarian/kategori, dan menyediakan tombol reset saat tidak ada hasil.
+
+Hosting produksi yang berhasil diperiksa: https://contohbeska.vercel.app. Repository telah terhubung ke Vercel; push main memicu deploy otomatis.

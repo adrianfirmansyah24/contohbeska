@@ -35,7 +35,10 @@
     for (const c of categories) {
       const option = Beska.element('option', '', c);option.value = c;category.append(option);
     }
-    const initialCategory = new URLSearchParams(location.search).get('kategori');
+    const query = new URLSearchParams(location.search);
+    search.value = query.get('q') || '';
+    const initialCategory = query.get('kategori');
+    category.parentElement.hidden = true;
     if (categories.includes(initialCategory)) category.value = initialCategory;
     if (chips) {
       chips.hidden = false;
@@ -62,12 +65,20 @@
       const title=Beska.element('h2','',p.name);title.id='product-dialog-title';content.append(title);
       if(p.character)content.append(Beska.element('p','product-character',p.character));
       if(p.description)content.append(Beska.element('p','',p.description));
-      if(demo)content.append(Beska.element('p','dialog-disclaimer',kind==='menu'?'Contoh menu untuk presentasi. Nama, bahan, harga, foto, dan ketersediaan belum dikonfirmasi sebagai menu Beskabean.':'Inspirasi profil rasa untuk presentasi, bukan produk Beskabean yang sudah dikonfirmasi.'));
+      if(demo)content.append(Beska.element('p','dialog-disclaimer',kind==='menu'?'Panduan jenis minuman dan teman kopi. Untuk pilihan yang tersedia, bahan, dan harga di Beskabean, tanyakan kepada tim café.':'Panduan mengenali karakter kopi. Untuk biji kopi Beskabean yang tersedia, tanyakan kepada roastery atau lihat toko Shopee.'));
       const account=kind==='beans'?'beskabean.roastery':'beskabean';
       content.append(Beska.external(kind==='beans'?'Tanya roastery di Instagram':'Tanya menu di Instagram',`https://www.instagram.com/${account}/`,'button primary'));
       dialog.append(content);dialog.showModal();
     }
     dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+    const emptyState = Beska.element('div','catalog-empty');
+    emptyState.hidden = true;
+    emptyState.append(Beska.element('h2','','Belum ketemu yang kamu cari?'),Beska.element('p','','Coba kata kunci lain, atau tampilkan semua pilihan.'));
+    const reset = Beska.element('button','button secondary','Tampilkan semua pilihan');
+    reset.type = 'button';
+    reset.addEventListener('click',()=>{search.value='';category.value='all';render();search.focus();});
+    emptyState.append(reset);
+    grid.after(emptyState);
     function render() {
       const keyword=search.value.toLocaleLowerCase('id').trim();
       const visible=items.filter(p=>(category.value==='all'||p.category===category.value)&&[p.name,p.description,p.origin,p.tastingNotes,p.character].filter(Boolean).join(' ').toLocaleLowerCase('id').includes(keyword));
@@ -85,13 +96,17 @@
         const fields=kind==='beans'?{origin:'Asal',type:'Jenis / blend',process:'Proses',roast:'Tingkat sangrai',tastingNotes:'Karakter rasa',weight:'Berat kemasan',brewGuide:'Rekomendasi seduh'}:{branchLabel:'Berlaku di cabang',variant:'Varian'};
         const dl=Beska.element('dl');Object.entries(fields).forEach(([key,label])=>{if(p[key])dl.append(Beska.element('dt','',label),Beska.element('dd','',p[key]));});if(dl.childNodes.length)body.append(dl);
         if(!demo&&Number.isFinite(p.price)&&p.price>=0)body.append(Beska.element('p','price',money.format(p.price)));
-        if(demo)body.append(Beska.element('span','demo-tag',kind==='menu'?'Contoh menu':'Inspirasi profil · Bukan produk resmi'));
         const detailButton=Beska.element('button','text-link product-detail','Lihat detail');detailButton.type='button';detailButton.setAttribute('aria-label',`Kenali ${p.name}`);detailButton.addEventListener('click',()=>detail(p));body.append(detailButton);
         if(!demo)for(const [key,label,type]of [['shopeeUrl','Beli di Shopee','shop'],['tokopediaUrl','Beli di Tokopedia','shop'],['whatsappUrl','Tanya ketersediaan','whatsapp']]){const u=Beska.safeUrl(p[key],type);if(u)body.append(Beska.external(label,u));}
         card.append(body);fragment.append(card);
       }
       grid.replaceChildren(fragment);
-      status.textContent=visible.length?`${visible.length} ${demo?(kind==='menu'?'contoh menu':'inspirasi profil kopi'):(kind==='menu'?'menu':'pilihan biji kopi')} ditampilkan${demo?' · Draf presentasi, bukan katalog resmi.':'.'}`:'Belum ada yang cocok. Coba kata kunci atau kategori lain.';
+      emptyState.hidden = visible.length > 0;
+      const url = new URL(location.href);
+      if(category.value==='all')url.searchParams.delete('kategori');else url.searchParams.set('kategori',category.value);
+      if(search.value.trim())url.searchParams.set('q',search.value.trim());else url.searchParams.delete('q');
+      history.replaceState(null,'',url);
+      status.textContent=visible.length?`${visible.length} ${demo?(kind==='menu'?'jenis minuman & teman kopi':'profil rasa'):(kind==='menu'?'menu':'pilihan biji kopi')} ditampilkan.`:'Belum ada yang cocok. Coba kata kunci atau kategori lain.';
     }
     search.addEventListener('input',render);category.addEventListener('change',render);render();
   } catch {console.info('Daftar di HTML tetap tersedia. Filter menunggu koneksi data.');}
