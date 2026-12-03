@@ -1,0 +1,22 @@
+{
+  "name": "Beskabean Coffee Roasters",
+  "status": "presentation-draft",
+  "instagramUrl": "https://www.instagram.com/beskabean/",
+  "roasteryInstagramUrl": "https://www.instagram.com/beskabean.roastery/",
+  "whatsappUrl": null,
+  "shopeeUrl": "https://shopee.co.id/beskabeanroastery",
+  "tokopediaUrl": null,
+  "chatbotEnabled": false,
+  "analyticsEnabled": false,
+  "tokopediaCandidateUrl": "https://tokopedia.link/bJrY3iLcWxb",
+  "tokopediaVerificationStatus": "inactive-404-user-confirmed",
+  "roastery": {
+    "name": "Beskabean Roastery",
+    "city": "Palembang",
+    "address": "Jl. Ratna Lrg. Gubah Atas No.50, RT.025, 29 Ilir, Kec. Ilir Bar. II, Kota Palembang, Sumatera Selatan 30126",
+    "mapsUrl": "https://www.google.com/maps/place/BESKABEAN+ROASTERY/data=!4m2!3m1!1s0x2e3b75da92d1aca1:0xd0d04f7605eadc18",
+    "verifiedAt": "2026-12-03"
+  },
+  "shopeeSourceUrl": "https://id.shp.ee/qti6eLZJ",
+  "shopeeVerifiedAt": "2026-12-03"
+}

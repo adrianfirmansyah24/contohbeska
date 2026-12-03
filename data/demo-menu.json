@@ -1,0 +1,242 @@
+[
+  {
+    "id": "contoh-1",
+    "name": "Espresso",
+    "category": "Kopi Espresso",
+    "description": "Pendek dan pekat. Untuk menikmati karakter kopi tanpa banyak tambahan.",
+    "image": "/assets/images/espresso.jpg",
+    "character": "Pekat · Ringkas",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-2",
+    "name": "Americano",
+    "category": "Kopi Espresso",
+    "description": "Espresso dan air untuk kopi hitam yang lebih ringan. Teman sederhana bagi percakapan panjang.",
+    "image": "/assets/images/espresso.jpg",
+    "character": "Kopi hitam · Bersih",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-3",
+    "name": "Long Black",
+    "category": "Kopi Espresso",
+    "description": "Kopi hitam dengan karakter espresso yang terasa. Untuk pagi yang ingin dimulai perlahan.",
+    "image": "/assets/images/espresso.jpg",
+    "character": "Tegas · Aromatik",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-4",
+    "name": "Cappuccino",
+    "category": "Kopi Espresso",
+    "description": "Kopi, susu, dan busa lembut. Ada rasa espresso yang hadir di setiap teguk yang creamy.",
+    "image": "/assets/images/coffee-brew.jpg",
+    "character": "Seimbang · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-5",
+    "name": "Caffè Latte",
+    "category": "Kopi Espresso",
+    "description": "Susu memberi ruang bagi espresso untuk terasa lebih akrab. Teman membuka halaman buku berikutnya.",
+    "image": "/assets/images/coffee-brew.jpg",
+    "character": "Susu · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-6",
+    "name": "Piccolo",
+    "category": "Kopi Espresso",
+    "description": "Porsi kecil dengan pertemuan kopi dan susu yang lebih terasa. Jeda singkat yang punya karakter.",
+    "image": "/assets/images/coffee-brew.jpg",
+    "character": "Kecil · Berkarakter",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-7",
+    "name": "Kopi Susu Gula Aren",
+    "category": "Kopi Susu",
+    "description": "Kopi, susu, dan manis gula aren yang akrab. Inspirasi teman hari yang tak perlu terburu-buru.",
+    "image": "/assets/images/iced-coffee.jpg",
+    "character": "Manis · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-8",
+    "name": "Vanilla Latte",
+    "category": "Kopi Susu",
+    "description": "Sentuhan vanilla di antara kopi dan susu. Lembut dan harum untuk menemani obrolan pertama.",
+    "image": "/assets/images/iced-coffee.jpg",
+    "character": "Vanilla · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-9",
+    "name": "Caramel Latte",
+    "category": "Kopi Susu",
+    "description": "Kopi susu dengan sentuhan karamel. Untuk yang menyukai kopi dengan sisi manis yang hangat.",
+    "image": "/assets/images/iced-coffee.jpg",
+    "character": "Caramel · Susu",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-10",
+    "name": "Hazelnut Latte",
+    "category": "Kopi Susu",
+    "description": "Nuansa hazelnut bertemu kopi dan susu. Inspirasi rasa yang hangat meski dinikmati dingin.",
+    "image": "/assets/images/iced-coffee.jpg",
+    "character": "Nuansa kacang · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-11",
+    "name": "Iced Caffè Latte",
+    "category": "Kopi Susu",
+    "description": "Espresso dan susu dengan kesegaran es. Teman santai untuk siang yang terasa panjang.",
+    "image": "/assets/images/iced-coffee.jpg",
+    "character": "Dingin · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-12",
+    "name": "Caffè Mocha",
+    "category": "Kopi Susu",
+    "description": "Kopi dan cokelat dalam satu cangkir. Pahit yang pas, manis yang akrab, dan susu yang menyatukannya.",
+    "image": "/assets/images/coffee-brew.jpg",
+    "character": "Cokelat · Kopi",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-13",
+    "name": "Chocolate",
+    "category": "Tanpa Kopi",
+    "description": "Rasa cokelat yang familiar untuk jeda tanpa kopi. Inspirasi pilihan untuk teman ngobrol.",
+    "image": "/assets/images/tea.jpg",
+    "character": "Cokelat · Lembut",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-14",
+    "name": "Matcha Latte",
+    "category": "Tanpa Kopi",
+    "description": "Karakter teh hijau bertemu susu. Inspirasi jeda untuk berganti sejenak dari kopi.",
+    "image": "/assets/images/matcha.jpg",
+    "character": "Teh hijau · Susu",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-15",
+    "name": "Red Velvet Latte",
+    "category": "Tanpa Kopi",
+    "description": "Inspirasi minuman creamy bernuansa kakao. Sesuatu yang manis di meja yang penuh cerita.",
+    "image": "/assets/images/tea.jpg",
+    "character": "Lembut · Kakao",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-16",
+    "name": "Lemon Tea",
+    "category": "Tanpa Kopi",
+    "description": "Teh dengan sentuhan lemon. Sederhana, ringan, dan segar untuk jeda di tengah hari.",
+    "image": "/assets/images/tea.jpg",
+    "character": "Citrus · Segar",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-17",
+    "name": "Lychee Tea",
+    "category": "Tanpa Kopi",
+    "description": "Aroma teh dan manis leci. Inspirasi minuman ringan untuk menyegarkan suasana.",
+    "image": "/assets/images/tea.jpg",
+    "character": "Fruity · Ringan",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-18",
+    "name": "Milk Chocolate",
+    "category": "Tanpa Kopi",
+    "description": "Cokelat susu yang lembut dan familiar. Menikmati waktu tanpa harus memilih kopi.",
+    "image": "/assets/images/tea.jpg",
+    "character": "Susu · Cokelat",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-19",
+    "name": "Butter Croissant",
+    "category": "Teman Kopi",
+    "description": "Lapisan pastry renyah bernuansa mentega. Inspirasi teman kopi sampai remah terakhir.",
+    "image": "/assets/images/pastry.jpg",
+    "character": "Mentega · Berlapis",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-20",
+    "name": "Pain au Chocolat",
+    "category": "Teman Kopi",
+    "description": "Pastry berlapis dengan cokelat di tengahnya. Bayangkan bersama kopi hitam atau latte.",
+    "image": "/assets/images/pastry.jpg",
+    "character": "Pastry · Cokelat",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-21",
+    "name": "Cinnamon Roll",
+    "category": "Teman Kopi",
+    "description": "Aroma kayu manis dan roti lembut. Inspirasi pasangan secangkir yang terasa hangat.",
+    "image": "/assets/images/pastry.jpg",
+    "character": "Kayu manis · Manis",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-22",
+    "name": "Chocolate Brownie",
+    "category": "Teman Kopi",
+    "description": "Inspirasi cake cokelat yang padat. Sedikit manis untuk mengimbangi kopi pilihanmu.",
+    "image": "/assets/images/brownie.jpg",
+    "character": "Cokelat · Padat",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-23",
+    "name": "Cheesecake",
+    "category": "Teman Kopi",
+    "description": "Lembut dengan perpaduan gurih dan manis. Contoh teman obrolan yang masih ingin dilanjutkan.",
+    "image": "/assets/images/pastry.jpg",
+    "character": "Lembut · Seimbang",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "contoh-24",
+    "name": "Cheese Toast",
+    "category": "Teman Kopi",
+    "description": "Roti panggang dan keju. Inspirasi camilan gurih untuk melengkapi meja kopimu.",
+    "image": "/assets/images/pastry.jpg",
+    "character": "Gurih · Roti panggang",
+    "publicationStatus": "demo",
+    "isDemo": true
+  }
+]

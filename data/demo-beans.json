@@ -1,0 +1,62 @@
+[
+  {
+    "id": "profil-1",
+    "name": "Lembut & Seimbang",
+    "category": "Profil Seimbang",
+    "description": "Inspirasi karakter yang akrab dan mudah dinikmati sehari-hari.",
+    "character": "Seimbang · Lembut",
+    "image": "/assets/images/coffee-beans.jpg",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "profil-2",
+    "name": "Cokelat & Kacang",
+    "category": "Profil Klasik",
+    "description": "Inspirasi nuansa cokelat dan kacang untuk kesan kopi yang hangat.",
+    "character": "Cokelat · Nutty",
+    "image": "/assets/images/coffee-beans.jpg",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "profil-3",
+    "name": "Buah & Cerah",
+    "category": "Profil Fruity",
+    "description": "Inspirasi karakter yang lebih cerah untuk menjelajahi sisi lain kopi.",
+    "character": "Buah · Cerah",
+    "image": "/assets/images/coffee-beans.jpg",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "profil-4",
+    "name": "Bunga & Ringan",
+    "category": "Profil Fruity",
+    "description": "Inspirasi profil aromatik yang ringan, dinikmati dengan tempo lebih pelan.",
+    "character": "Floral · Ringan",
+    "image": "/assets/images/coffee-beans.jpg",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "profil-5",
+    "name": "Pekat & Penuh",
+    "category": "Profil Klasik",
+    "description": "Inspirasi karakter tegas yang menetap setelah diteguk.",
+    "character": "Tegas · Penuh",
+    "image": "/assets/images/coffee-beans.jpg",
+    "publicationStatus": "demo",
+    "isDemo": true
+  },
+  {
+    "id": "profil-6",
+    "name": "Teman Susu",
+    "category": "Profil Seimbang",
+    "description": "Inspirasi karakter biji untuk kopi susu dan ritual kopi di rumah.",
+    "character": "Seimbang · Milky",
+    "image": "/assets/images/coffee-beans.jpg",
+    "publicationStatus": "demo",
+    "isDemo": true
+  }
+]

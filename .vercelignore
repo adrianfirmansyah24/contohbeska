@@ -1,0 +1,7 @@
+.git
+.DS_Store
+*.command
+*.zip
+*.md
+scripts/
+deliverables/preview-*.png

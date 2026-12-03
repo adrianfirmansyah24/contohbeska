@@ -1,0 +1,31 @@
+# Hasil pemeriksaan — 3 Desember 2026
+
+- Chrome: 8 halaman × lebar 360, 390, 768, 1366 px; tidak ada gulir horizontal atau gambar rusak.
+- Tampilan beranda desktop, HP, halaman ulasan, dan seluruh bagian beranda diperiksa melalui tangkapan layar.
+- Menu mobile: buka/tutup, status aria-expanded, dan Escape lulus.
+- Tombol ulasan utama menuju Google cabang UPN secara langsung.
+- File PNG QR dibaca secara independen memakai Apple Vision. Hasil: `https://search.google.com/local/writereview?placeid=ChIJF4J4VIXvaS4RIL2UgqbR_No`, sesuai tombol dan manifest.
+- Tautan Google tanpa login mencapai halaman login Google dengan URL penulisan ulasan sebagai tujuan lanjutan. Formulir setelah login belum diperiksa.
+- Unduhan PNG, SVG, dan halaman cetak tersedia.
+- Filter katalog diuji dengan data sementara dalam memori browser: dua produk terbit tampil, produk draft tersembunyi, pencarian menyisakan satu hasil, pencarian tidak cocok menghasilkan keadaan kosong. Data uji tidak disimpan pada website.
+- URL javascript:, domain tiruan Google, dan URL dengan kredensial ditolak.
+- Kegagalan JSON disimulasikan: tautan Google dan gambar QR pada HTML tetap dapat dipakai.
+- Sintaks JavaScript, seluruh referensi lokal HTML, atribut gambar, ID unik, h1 tunggal, keamanan tab eksternal, dan format JSON lulus.
+
+Belum dilakukan: pengujian Android/iPhone fisik, hasil cetak fisik, profil dalam formulir Google setelah login, Lighthouse, domain produksi, dan pengujian hosting. Konten menu/harga/beans resmi masih belum diberikan. Chatbot ditunda.
+
+## Perluasan café dan identitas terbaru
+
+- Tema off-white/hitam, wordmark tipografi berdasarkan referensi terbaru, aksen maroon.
+- 8 halaman pada 360, 390, 768, dan 1366 px diuji ulang: tanpa overflow atau gambar rusak.
+- 24 contoh menu tampil; 4 kategori berisi 6 contoh masing-masing. Pencarian Cappuccino menghasilkan 1 hasil. Tautan langsung kategori Teman Kopi menampilkan 6 contoh.
+- Dialog detail membuka produk yang benar dan ditutup dengan Escape.
+- 6 inspirasi profil kopi tampil terpisah dari data produk resmi.
+- Link Shopee pendek berhasil menuju shopee.co.id/beskabeanroastery, HTTP 200; tombol menggunakan URL toko langsung.
+- Tautan Tokopedia gagal 404 pada URL singkat dan lengkap; pengguna mengonfirmasi tidak dapat dibuka. Tidak ada tautan Tokopedia aktif.
+- Maps roastery Palembang dapat dibuka; lokasi ditampilkan terpisah dari café UPN Jakarta.
+- QR tetap berisi URL UPN sebelumnya. PDF A5 diperbarui dengan wordmark baru.
+
+## Penyelarasan warna
+
+Seluruh warna maroon/merah pada CSS aktif, hover, fokus, kategori, metadata browser, dan poster QR diganti palet netral. QR dibuat ulang dengan warna charcoal tanpa mengubah URL. Katalog/filter/detail dan tautan Shopee diuji ulang; PDF A5 diperbarui.
