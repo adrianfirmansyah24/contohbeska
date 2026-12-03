@@ -50,3 +50,11 @@ Seluruh warna maroon/merah pada CSS aktif, hover, fokus, kategori, metadata brow
 - Pencarian Orange Americano menghasilkan 1 menu; Butterscotch menghasilkan 2 menu.
 - Dialog Deep Ocean membuka nama dan file foto yang benar.
 - Pencocokan visual: Senja hijau, Deep Ocean biru, Jingga merah muda.
+
+## Poster asli dan Oat Series
+
+- 31 nama menu unik; Oat Series menambah empat nama sesuai poster.
+- Empat file poster asli dipetakan ke sembilan menu/varian yang sesuai.
+- Semua poster dimuat dan memakai object-fit:contain pada galeri, kartu, dan dialog.
+- Detail Orange Americano memuat poster Orange Americano, tanpa label ilustrasi.
+- Delapan halaman pada empat lebar layar diuji ulang tanpa overflow/gambar rusak.

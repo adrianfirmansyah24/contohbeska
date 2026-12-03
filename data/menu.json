@@ -1,5 +1,69 @@
 [
   {
+    "id": "oat-latte",
+    "name": "Oat Latte",
+    "category": "Oat Series",
+    "description": "Pilihan Oat Series Beskabean dengan tambahan oat.",
+    "publicationStatus": "published",
+    "verifiedAt": "2026-12-03",
+    "price": null,
+    "image": "/assets/images/products/oat-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Oat Series",
+    "imageWidth": 904,
+    "imageHeight": 1280,
+    "posterGroup": "Oat Series"
+  },
+  {
+    "id": "kopi-susu-oat",
+    "name": "Kopi Susu Oat",
+    "category": "Oat Series",
+    "description": "Pilihan Oat Series Beskabean dengan tambahan oat.",
+    "publicationStatus": "published",
+    "verifiedAt": "2026-12-03",
+    "price": null,
+    "image": "/assets/images/products/oat-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Oat Series",
+    "imageWidth": 904,
+    "imageHeight": 1280,
+    "posterGroup": "Oat Series"
+  },
+  {
+    "id": "matcha-oat-latte",
+    "name": "Matcha Oat Latte",
+    "category": "Oat Series",
+    "description": "Pilihan Oat Series Beskabean dengan tambahan oat.",
+    "publicationStatus": "published",
+    "verifiedAt": "2026-12-03",
+    "price": null,
+    "image": "/assets/images/products/oat-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Oat Series",
+    "imageWidth": 904,
+    "imageHeight": 1280,
+    "posterGroup": "Oat Series"
+  },
+  {
+    "id": "choco-oat-latte",
+    "name": "Choco Oat Latte",
+    "category": "Oat Series",
+    "description": "Pilihan Oat Series Beskabean dengan tambahan oat.",
+    "publicationStatus": "published",
+    "verifiedAt": "2026-12-03",
+    "price": null,
+    "image": "/assets/images/products/oat-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Oat Series",
+    "imageWidth": 904,
+    "imageHeight": 1280,
+    "posterGroup": "Oat Series"
+  },
+  {
     "id": "kopi-susu-beska",
     "name": "Kopi Susu Beska",
     "category": "Signature Coffee",
@@ -194,8 +258,13 @@
     "publicationStatus": "published",
     "verifiedAt": "2026-12-03",
     "price": null,
-    "image": "/assets/images/espresso.jpg",
-    "imageIsIllustration": true
+    "image": "/assets/images/products/orange-americano.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Orange Americano",
+    "imageWidth": 1240,
+    "imageHeight": 1550,
+    "posterGroup": "Orange Americano"
   },
   {
     "id": "caramel-macchiato",
@@ -205,8 +274,13 @@
     "publicationStatus": "published",
     "verifiedAt": "2026-12-03",
     "price": null,
-    "image": "/assets/images/iced-coffee.jpg",
-    "imageIsIllustration": true
+    "image": "/assets/images/products/macchiato-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Macchiato Series",
+    "imageWidth": 1600,
+    "imageHeight": 1441,
+    "posterGroup": "Macchiato Series"
   },
   {
     "id": "pistachio-macchiato",
@@ -216,8 +290,13 @@
     "publicationStatus": "published",
     "verifiedAt": "2026-12-03",
     "price": null,
-    "image": "/assets/images/iced-coffee.jpg",
-    "imageIsIllustration": true
+    "image": "/assets/images/products/macchiato-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Macchiato Series",
+    "imageWidth": 1600,
+    "imageHeight": 1441,
+    "posterGroup": "Macchiato Series"
   },
   {
     "id": "hazelnut-macchiato",
@@ -227,8 +306,13 @@
     "publicationStatus": "published",
     "verifiedAt": "2026-12-03",
     "price": null,
-    "image": "/assets/images/iced-coffee.jpg",
-    "imageIsIllustration": true
+    "image": "/assets/images/products/macchiato-series.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Macchiato Series",
+    "imageWidth": 1600,
+    "imageHeight": 1441,
+    "posterGroup": "Macchiato Series"
   },
   {
     "id": "butterscotch-sea-salt-latte",
@@ -249,8 +333,13 @@
     "publicationStatus": "published",
     "verifiedAt": "2026-12-03",
     "price": null,
-    "image": "/assets/images/iced-coffee.jpg",
-    "imageIsIllustration": true
+    "image": "/assets/images/products/kopi-butterscotch.jpg",
+    "imageIsIllustration": false,
+    "imageType": "poster",
+    "imageAlt": "Poster Beskabean: Kopi Butterscotch",
+    "imageWidth": 1240,
+    "imageHeight": 1550,
+    "posterGroup": "Kopi Butterscotch"
   },
   {
     "id": "dirty-latte",

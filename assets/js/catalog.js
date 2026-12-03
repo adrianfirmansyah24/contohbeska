@@ -51,6 +51,16 @@
     }
     const money = new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0});
     const safeImage = src => typeof src === 'string' && /^\/assets\/images\/(?:products\/)?[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp)$/.test(src);
+    function productImage(p, className='') {
+      const img=Beska.element('img',className);
+      img.src=p.image;
+      img.alt=p.imageAlt || ((demo||p.imageIsIllustration===true)?`Foto ilustrasi kategori ${p.category}, bukan foto produk ${p.name}`:p.name);
+      if(p.imageType==='poster')img.classList.add('product-image-poster');
+      else if(p.imageIsIllustration===false)img.classList.add('product-image-original');
+      img.width=p.imageWidth || (p.imageIsIllustration===false?1400:600);
+      img.height=p.imageHeight || (p.imageIsIllustration===false?1400:450);
+      return img;
+    }
     const dialog = Beska.element('dialog','product-dialog');
     dialog.setAttribute('aria-labelledby','product-dialog-title');
     document.body.append(dialog);
@@ -58,7 +68,7 @@
       const close = Beska.element('button','dialog-close','Tutup');close.type='button';close.addEventListener('click',()=>dialog.close());
       dialog.replaceChildren(close);
       if(safeImage(p.image)) {
-        const img=Beska.element('img','dialog-image');img.src=p.image;img.alt=(demo||p.imageIsIllustration===true)?'Foto ilustrasi kategori, bukan foto produk resmi':p.name;if(p.imageIsIllustration===false)img.classList.add('product-image-original');img.width=p.imageIsIllustration===false?1400:600;img.height=p.imageIsIllustration===false?1400:450;dialog.append(img);
+        dialog.append(productImage(p,'dialog-image'));
       }
       const content=Beska.element('div','dialog-content');
       content.append(Beska.element('p','eyebrow',p.category));
@@ -87,7 +97,7 @@
       for(const p of visible){
         const card=Beska.element('article','catalog-card');
         if(safeImage(p.image)){
-          const figure=Beska.element('figure','product-photo');const img=Beska.element('img');img.src=p.image;img.alt=(demo||p.imageIsIllustration===true)?`Foto ilustrasi kategori ${p.category}, bukan foto produk ${p.name}`:p.name;if(p.imageIsIllustration===false)img.classList.add('product-image-original');img.width=p.imageIsIllustration===false?1400:600;img.height=p.imageIsIllustration===false?1400:450;img.loading='lazy';figure.append(img);if(demo||p.imageIsIllustration===true)figure.append(Beska.element('figcaption','','FOTO ILUSTRASI'));card.append(figure);
+          const figure=Beska.element('figure','product-photo');const img=productImage(p);img.loading='lazy';figure.append(img);if(demo||p.imageIsIllustration===true)figure.append(Beska.element('figcaption','','FOTO ILUSTRASI'));card.append(figure);
         }
         const body=Beska.element('div','product-body');
         if(p.category)body.append(Beska.element('p','eyebrow',p.category));body.append(Beska.element('h2','',p.name));
