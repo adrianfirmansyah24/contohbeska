@@ -38,3 +38,15 @@ Seluruh warna maroon/merah pada CSS aktif, hover, fokus, kategori, metadata brow
 - Navigasi HP memiliki tiga tautan dan menyorot halaman aktif. Dropdown kategori ganda disembunyikan; kategori tersedia lewat tombol.
 - Header sticky dan FAQ native details berfungsi.
 - PDF QR diperbarui untuk menghapus catatan draf cetak.
+
+## Pembaruan menu Beskabean
+
+- 27 nama menu unik sesuai teks dan poster pengguna; Orange Americano tidak duplikat.
+- Harga tidak ditampilkan karena belum diberikan.
+- Tiga foto squash dipetakan sesuai urutan nama pengguna; stok ilustrasi tetap diberi keterangan.
+- JSON menu resmi, fallback HTML, dan pilihan beranda diperbarui bersama.
+- Delapan halaman × empat ukuran layar diuji ulang tanpa overflow atau gambar rusak.
+- Jumlah hasil: Signature Coffee 6, Espresso Based 12, Macchiato Series 3, Kreasi Kopi 3, Squash 3.
+- Pencarian Orange Americano menghasilkan 1 menu; Butterscotch menghasilkan 2 menu.
+- Dialog Deep Ocean membuka nama dan file foto yang benar.
+- Pencocokan visual: Senja hijau, Deep Ocean biru, Jingga merah muda.

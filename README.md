@@ -59,7 +59,7 @@ Data berada di `data/`. `site.json` memuat kontak/konfigurasi publik sebagai cat
 
 `branches.json`: cabang hanya dirender jika `publicationStatus` adalah `published`, ID aman, nama/alamat terisi, `verifiedAt` terisi, dan host Maps diizinkan. Isi tanggal verifikasi nyata. Jangan menebak jam atau nomor kontak. Perbarui juga fallback HTML pada halaman cabang dan ulasan supaya tautan penting tetap ada saat JavaScript/JSON gagal. Jika menambah cabang kedua, ubah tautan utama di HTML ke `/ulasan/` untuk pemilih cabang; saat hanya satu cabang, tombol langsung ke Google.
 
-`menu.json` dan `beans.json` masih kosong karena data resmi belum diberikan. Panduan pengenalan minuman memakai `demo-menu.json` (24 jenis minuman/teman kopi) dan `demo-beans.json` (6 profil rasa). Keduanya ditampilkan sebagai panduan umum, tanpa harga atau klaim bahwa semua pilihan tersedia di Beskabean. Halaman katalog hanya memuat data demo bila tidak ada produk resmi dan atribut `data-preview="true"` aktif. Untuk mengubah panduan menjadi katalog Beskabean resmi, isi data produk yang telah disetujui lalu perbarui fallback HTML dan pilihan di beranda. Masukkan hanya produk yang disetujui. Contoh skema berikut dokumentasi internal, **bukan produk Beskabean yang aktif**:
+`menu.json` kini memuat 27 menu yang disampaikan pengguna pada 3 Desember 2026: 6 Signature Coffee, 12 Espresso Based, 3 Macchiato Series, 3 Kreasi Kopi, dan 3 Squash. Deskripsi 18 menu utama mengikuti teks pengguna; menu lain memakai nama yang diberikan atau terbaca pada poster tanpa menebak resep. Harga belum diberikan sehingga tidak ditampilkan. `beans.json` masih kosong; halaman beans tetap berupa panduan karakter kopi melalui `demo-beans.json`. Masukkan hanya produk yang disetujui. Contoh skema berikut dokumentasi internal, **bukan produk Beskabean yang aktif**:
 
 ```json
 {
@@ -137,3 +137,9 @@ Tema terakhir memakai hitam/charcoal, abu hangat, dan off-white, termasuk hover,
 Label draf/presentasi dihapus dari halaman publik. Konten yang belum dikonfirmasi sebagai produk Beskabean dijelaskan sebagai panduan jenis minuman dan karakter rasa, dengan tautan untuk menanyakan menu aktual. Tidak ada harga yang dikarang. Header tetap terlihat saat menggulir; navigasi bawah HP memuat Menu, Lokasi, dan Ulasan Google. Beranda menyediakan empat akses cepat dan FAQ. Pencarian memakai satu kontrol kategori, mendukung tautan pencarian/kategori, dan menyediakan tombol reset saat tidak ada hasil.
 
 Hosting produksi yang berhasil diperiksa: https://contohbeska.vercel.app. Repository telah terhubung ke Vercel; push main memicu deploy otomatis.
+
+## Menu yang dikonfirmasi pengguna
+
+Daftar menu dan deskripsi terbaru menggantikan contoh menu lama, termasuk pada fallback HTML dan empat pilihan di beranda. Orange Americano yang ada pada teks serta poster hanya dibuat satu entri. Nama empat gambar tanpa judul mengikuti urutan pengguna: Dirty Latte, Senja Squash, Deep Ocean, Jingga Squash.
+
+Tiga file foto squash tersedia secara lokal dan dipakai sebagai foto produk: FOW09887.jpg.jpeg (Senja Squash), FOW09889.jpg.jpeg (Deep Ocean), FOW09886.jpg.jpeg (Jingga Squash). File dioptimalkan ke sisi terpanjang 1400 px untuk website tanpa mengubah isinya. Foto poster dan Dirty Latte dari chat tidak tersedia sebagai file lokal pada sesi ini; menu lainnya tetap memakai foto ilustrasi berketerangan jelas. File FOW09928.jpg.jpeg yang berisi minuman bertopping popcorn tidak dipakai karena tidak sesuai foto Dirty Latte dan belum diberi nama menu oleh pengguna.
