@@ -66,8 +66,8 @@ async function loadBranches() {
         const card = Beska.element('article', 'branch-card');
         if (selected === branch.id) card.classList.add('highlight');
         card.id = `cabang-${branch.id}`;
-        card.append(Beska.element('p', 'eyebrow', 'BESKABEAN · JAKARTA'), Beska.element('h2', '', branch.name), Beska.element('p', '', branch.address));
-        if (Array.isArray(branch.openingHours) && branch.openingHours.length) card.append(Beska.element('p', '', branch.openingHours.join(' · ')));
+        card.append(Beska.element('p', 'eyebrow', 'BESKABEAN JAKARTA'), Beska.element('h2', '', branch.name), Beska.element('p', '', branch.address));
+        if (Array.isArray(branch.openingHours) && branch.openingHours.length) card.append(Beska.element('p', '', branch.openingHours.join(', ')));
         if (branch.accessNotes) card.append(Beska.element('p', '', branch.accessNotes));
         const review = Beska.safeUrl(branch.reviewUrl, 'review');
         if (review) card.append(Beska.external('Tulis ulasan Google', review, 'button primary'));

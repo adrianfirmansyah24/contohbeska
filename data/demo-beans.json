@@ -4,7 +4,7 @@
     "name": "Lembut & Seimbang",
     "category": "Profil Seimbang",
     "description": "Inspirasi karakter yang akrab dan mudah dinikmati sehari-hari.",
-    "character": "Seimbang · Lembut",
+    "character": "Seimbang, Lembut",
     "image": "/assets/images/coffee-beans.jpg",
     "publicationStatus": "demo",
     "isDemo": true
@@ -14,7 +14,7 @@
     "name": "Cokelat & Kacang",
     "category": "Profil Klasik",
     "description": "Inspirasi nuansa cokelat dan kacang untuk kesan kopi yang hangat.",
-    "character": "Cokelat · Nutty",
+    "character": "Cokelat, Nutty",
     "image": "/assets/images/coffee-beans.jpg",
     "publicationStatus": "demo",
     "isDemo": true
@@ -24,7 +24,7 @@
     "name": "Buah & Cerah",
     "category": "Profil Fruity",
     "description": "Inspirasi karakter yang lebih cerah untuk menjelajahi sisi lain kopi.",
-    "character": "Buah · Cerah",
+    "character": "Buah, Cerah",
     "image": "/assets/images/coffee-beans.jpg",
     "publicationStatus": "demo",
     "isDemo": true
@@ -34,7 +34,7 @@
     "name": "Bunga & Ringan",
     "category": "Profil Fruity",
     "description": "Inspirasi profil aromatik yang ringan, dinikmati dengan tempo lebih pelan.",
-    "character": "Floral · Ringan",
+    "character": "Floral, Ringan",
     "image": "/assets/images/coffee-beans.jpg",
     "publicationStatus": "demo",
     "isDemo": true
@@ -44,7 +44,7 @@
     "name": "Pekat & Penuh",
     "category": "Profil Klasik",
     "description": "Inspirasi karakter tegas yang menetap setelah diteguk.",
-    "character": "Tegas · Penuh",
+    "character": "Tegas, Penuh",
     "image": "/assets/images/coffee-beans.jpg",
     "publicationStatus": "demo",
     "isDemo": true
@@ -54,7 +54,7 @@
     "name": "Teman Susu",
     "category": "Profil Seimbang",
     "description": "Inspirasi karakter biji untuk kopi susu dan ritual kopi di rumah.",
-    "character": "Seimbang · Milky",
+    "character": "Seimbang, Milky",
     "image": "/assets/images/coffee-beans.jpg",
     "publicationStatus": "demo",
     "isDemo": true

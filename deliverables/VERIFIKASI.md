@@ -8,6 +8,12 @@
 - Pencarian Orange Americano menyisakan satu kartu; detail menampilkan judul serta poster yang benar. Hasil kosong menampilkan tombol reset; filter Squash menampilkan tiga menu.
 - Belum diuji pada Android/iPhone fisik. Pengiriman ulasan setelah login tetap dilakukan oleh pengguna di Google.
 
+## Penyederhanaan label dan hover navbar
+
+- Titik pemisah pada label lokasi, keterangan foto, serta karakter biji kopi dihapus atau diganti koma. Tanda baca kalimat tetap normal.
+- Garis bawah tautan dan label lokasi dihapus. Navbar memakai latar hangat saat hover dan latar lembut pada halaman aktif; fokus keyboard tetap terlihat.
+- Lima halaman diperiksa pada 320, 390, dan 1366 px. Hover desktop berubah tanpa garis bawah; jarak filter horizontal pada 320 px dirapikan.
+
 ## Catatan pemeriksaan sebelumnya — 3 Desember 2026
 
 Catatan berikut merupakan riwayat versi sebelumnya; jumlah menu dan susunan navigasi terkini mengikuti pemeriksaan 4 Desember di atas.
