@@ -1,4 +1,16 @@
-# Hasil pemeriksaan — 3 Desember 2026
+# Hasil pemeriksaan — 4 Desember 2026
+
+- Chrome headless: 8 halaman × 7 lebar (320, 360, 390, 600, 768, 1024, 1366 px), total 56 tampilan. Tidak ada gulir horizontal atau gambar rusak; setiap halaman memiliki satu h1.
+- Tidak ada elemen header/bar pengumuman tambahan. Lima tautan navbar tetap terlihat pada semua ukuran tersebut.
+- Beranda menempatkan tombol ulasan Google di bagian pertama (posisi atas tombol sekitar 368–441 px dari atas viewport pada ukuran uji). QR dan URL cabang UPN tetap sama.
+- Tangkapan layar beranda desktop/HP, menu HP, dan ulasan HP diperiksa secara visual. Palet krem hangat, jarak, ukuran huruf, serta susunan kartu disesuaikan.
+- Katalog berisi 31 menu. Galeri poster tertutup secara default dan berada setelah katalog.
+- Pencarian Orange Americano menyisakan satu kartu; detail menampilkan judul serta poster yang benar. Hasil kosong menampilkan tombol reset; filter Squash menampilkan tiga menu.
+- Belum diuji pada Android/iPhone fisik. Pengiriman ulasan setelah login tetap dilakukan oleh pengguna di Google.
+
+## Catatan pemeriksaan sebelumnya — 3 Desember 2026
+
+Catatan berikut merupakan riwayat versi sebelumnya; jumlah menu dan susunan navigasi terkini mengikuti pemeriksaan 4 Desember di atas.
 
 - Chrome: 8 halaman × lebar 360, 390, 768, 1366 px; tidak ada gulir horizontal atau gambar rusak.
 - Tampilan beranda desktop, HP, halaman ulasan, dan seluruh bagian beranda diperiksa melalui tangkapan layar.

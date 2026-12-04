@@ -1,6 +1,10 @@
 # Beskabean Coffee Roasters
 
-Website statis dengan HTML, CSS, dan JavaScript. Tema off-white dan hitam mengikuti referensi wordmark terbaru pengguna, dengan abu hangat sebagai aksen. Hanya identitas Beskabean yang ditampilkan. Tidak ada framework, database, login, checkout, chatbot, atau analitik.
+Website statis dengan HTML, CSS, dan JavaScript. Tema krem hangat dan charcoal mengikuti referensi wordmark terbaru pengguna. Hanya identitas Beskabean yang ditampilkan. Tidak ada framework, database, login, checkout, chatbot, atau analitik.
+
+## Navigasi dan tampilan
+
+Satu navbar tanpa bar pengumuman atau header tambahan. Pada HP, nama Beskabean dan tombol ulasan ada di baris pertama, lima tautan halaman tetap terlihat di baris kedua. Akses cepat Menu, Lokasi, dan Ulasan Google tersedia di bawah. Kartu menu beralih ke susunan foto dan teks berdampingan di HP; kategori bisa digeser. Tombol ulasan langsung membuka Google cabang UPN, tanpa memilihkan bintang.
 
 ## Buka website
 
@@ -14,8 +18,8 @@ Buka http://127.0.0.1:8000. Alternatif: jalankan `Buka Website.command` di Mac. 
 
 ## Halaman
 
-- `/`: beranda dengan ulasan sebagai tindakan utama, pengantar café dan roastery, serta cabang UPN.
-- `/menu/`: tempat katalog café. Pencarian dan filter aktif setelah produk resmi dimasukkan.
+- `/`: tombol ulasan Google dan QR langsung di bagian pertama, diikuti panduan singkat, pilihan menu, lokasi UPN, dan FAQ.
+- `/menu/`: 31 menu dengan pencarian, filter kategori, dan detail. Poster lengkap tersedia dalam bagian yang dapat dibuka setelah katalog.
 - `/beans/`: tempat katalog roastery beserta asal, proses, sangrai, rasa, berat, dan kanal beli bila tersedia.
 - `/cabang/`: cabang yang telah diterbitkan.
 - `/ulasan/`: tautan ulasan dan unduhan QR per cabang.
