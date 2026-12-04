@@ -1,8 +1,8 @@
 # Hasil pemeriksaan — 4 Desember 2026
 
 - Chrome headless: 8 halaman × 7 lebar (320, 360, 390, 600, 768, 1024, 1366 px), total 56 tampilan. Tidak ada gulir horizontal atau gambar rusak; setiap halaman memiliki satu h1.
-- Tidak ada elemen header/bar pengumuman tambahan. Lima tautan navbar tetap terlihat pada semua ukuran tersebut.
-- Beranda menempatkan tombol ulasan Google di bagian pertama (posisi atas tombol sekitar 368–441 px dari atas viewport pada ukuran uji). QR dan URL cabang UPN tetap sama.
+- Tidak ada elemen header/bar pengumuman tambahan. Lima tautan navbar tersedia langsung di desktop dan melalui tombol Menu situs pada HP.
+- Beranda menempatkan tombol ulasan Google di bagian pertama. QR dan URL cabang UPN tetap sama.
 - Tangkapan layar beranda desktop/HP, menu HP, dan ulasan HP diperiksa secara visual. Palet krem hangat, jarak, ukuran huruf, serta susunan kartu disesuaikan.
 - Katalog berisi 31 menu. Galeri poster tertutup secara default dan berada setelah katalog.
 - Pencarian Orange Americano menyisakan satu kartu; detail menampilkan judul serta poster yang benar. Hasil kosong menampilkan tombol reset; filter Squash menampilkan tiga menu.
@@ -19,6 +19,14 @@
 - Dua tautan Maps pengguna berhasil mengarah ke Beskabean Coffee Bidakara 2 Jakarta dan Beskabean Oil Centre Jakarta (HTTP 200).
 - Data JSON dan fallback HTML memuat tiga cabang Jakarta. Tautan Maps sesuai pada lebar 320, 390, dan 1366 px; tidak ada overflow. Tampilan HP diperiksa melalui tangkapan layar.
 - Saat JSON diblokir, tiga kartu lokasi tetap tampil. Tombol ulasan utama dan QR tetap untuk UPN; lokasi baru hanya menampilkan Maps.
+
+## Penyederhanaan tampilan HP
+
+- Navbar HP menjadi satu baris dengan tombol Menu situs. Lima tautan dibuka saat tombol ditekan; Escape mengembalikan fokus dan klik di luar navbar menutup menu.
+- Bar bawah hanya berisi satu tombol ulasan Google. Judul halaman dibuat langsung, margin 20–24 px di HP, uraian Tentang dipendekkan, dan gambar pendukung diperkecil.
+- Kartu menu HP menampilkan nama serta detail untuk membaca uraian lengkap. Seluruh 31 produk tetap tersedia.
+- Chrome: 8 halaman × 7 lebar (320, 360, 390, 600, 768, 1024, 1366 px), 56 tampilan tanpa overflow atau gambar rusak. Navbar terlipat hanya pada lebar hingga 820 px.
+- Tangkapan layar beranda, Tentang, katalog, serta navigasi terbuka diperiksa secara visual. Pencarian dan dialog Orange Americano berfungsi. Saat JavaScript mati, lima tautan navigasi tetap tampil tanpa overflow.
 
 ## Catatan pemeriksaan sebelumnya — 3 Desember 2026
 

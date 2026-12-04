@@ -1,8 +1,26 @@
 'use strict';
 document.documentElement.classList.add('js');
-document.querySelectorAll('.mobile-nav-link').forEach(link => {
-  if (new URL(link.href).pathname === location.pathname) link.setAttribute('aria-current', 'page');
+const navToggle = document.querySelector('.nav-toggle');
+const navigation = document.getElementById('navigation');
+function closeNavigation() {
+  navToggle?.setAttribute('aria-expanded', 'false');
+  navigation?.classList.remove('is-open');
+}
+navToggle?.addEventListener('click', () => {
+  const open = navToggle.getAttribute('aria-expanded') !== 'true';
+  navToggle.setAttribute('aria-expanded', String(open));
+  navigation?.classList.toggle('is-open', open);
 });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navToggle?.getAttribute('aria-expanded') === 'true') {
+    closeNavigation();
+    navToggle.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!event.target.closest('.site-navbar')) closeNavigation();
+});
+window.matchMedia('(max-width: 820px)').addEventListener('change', closeNavigation);
 window.Beska = {
   // Only explicit, supported destinations can become outgoing links.
   safeUrl(value, type) {

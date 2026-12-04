@@ -4,7 +4,7 @@ Website statis dengan HTML, CSS, dan JavaScript. Tema krem hangat dan charcoal m
 
 ## Navigasi dan tampilan
 
-Satu navbar tanpa bar pengumuman atau header tambahan. Pada HP, nama Beskabean dan tombol ulasan ada di baris pertama, lima tautan halaman tetap terlihat di baris kedua. Akses cepat Menu, Lokasi, dan Ulasan Google tersedia di bawah. Kartu menu beralih ke susunan foto dan teks berdampingan di HP; kategori bisa digeser. Tombol ulasan langsung membuka Google cabang UPN, tanpa memilihkan bintang.
+Satu navbar tanpa bar pengumuman atau header tambahan. Pada layar hingga 820 px, tombol Menu situs membuka lima tautan halaman; Escape atau klik di luar navbar menutupnya. Tanpa JavaScript, tautan tetap terlihat. Satu tombol ulasan Google tersedia di bawah. Pada HP, judul dan isi halaman lebih ringkas, foto pendukung lebih pendek, serta margin lebih lega. Kartu katalog menampilkan nama dan tombol detail; uraian lengkap dibuka lewat detail. Kategori bisa digeser. Tombol ulasan langsung membuka Google cabang UPN, tanpa memilihkan bintang.
 
 ## Buka website
 
