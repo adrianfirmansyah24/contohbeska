@@ -12,5 +12,33 @@
     "reviewUrl": "https://search.google.com/local/writereview?placeid=ChIJF4J4VIXvaS4RIL2UgqbR_No",
     "whatsappUrl": null,
     "qrReady": true
+  },
+  {
+    "id": "bidakara",
+    "name": "Beskabean Coffee Bidakara 2 Jakarta",
+    "address": "Menara Bidakara, Menteng Dalam, Tebet, Jakarta Selatan.",
+    "mapsUrl": "https://maps.app.goo.gl/f8EcxkyC9hxu3DtQ7",
+    "publicationStatus": "published",
+    "verifiedAt": "2026-12-04",
+    "verificationNotes": "Nama dan lokasi diperiksa dari tujuan pengalihan tautan Google Maps yang diberikan pengguna. HTTP 200. Tautan khusus ulasan belum diberikan.",
+    "openingHours": [],
+    "accessNotes": "Konfirmasi jam buka dan akses kunjungan melalui Instagram sebelum datang.",
+    "reviewUrl": null,
+    "whatsappUrl": null,
+    "qrReady": false
+  },
+  {
+    "id": "oil-centre",
+    "name": "Beskabean Oil Centre Jakarta",
+    "address": "Oil Centre, Jl. M.H. Thamrin No.9, Gondangdia, Menteng, Jakarta Pusat.",
+    "mapsUrl": "https://maps.app.goo.gl/3WHj1zh9xheYctra6",
+    "publicationStatus": "published",
+    "verifiedAt": "2026-12-04",
+    "verificationNotes": "Nama dan lokasi diperiksa dari tujuan pengalihan tautan Google Maps yang diberikan pengguna. HTTP 200. Tautan khusus ulasan belum diberikan.",
+    "openingHours": [],
+    "accessNotes": "Konfirmasi jam buka dan akses kunjungan melalui Instagram sebelum datang.",
+    "reviewUrl": null,
+    "whatsappUrl": null,
+    "qrReady": false
   }
 ]

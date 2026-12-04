@@ -73,7 +73,7 @@ async function loadBranches() {
         if (review) card.append(Beska.external('Tulis ulasan Google', review, 'button primary'));
         const actions = Beska.element('div', 'branch-actions');
         const maps = Beska.safeUrl(branch.mapsUrl, 'maps');
-        if (maps) actions.append(Beska.external('Buka Google Maps', maps));
+        if (maps) actions.append(Beska.external('Buka Google Maps', maps, review ? 'text-link' : 'button primary'));
         const whatsapp = Beska.safeUrl(branch.whatsappUrl, 'whatsapp');
         if (whatsapp) actions.append(Beska.external('Hubungi cabang', whatsapp));
         card.append(actions);

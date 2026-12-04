@@ -21,7 +21,7 @@ Buka http://127.0.0.1:8000. Alternatif: jalankan `Buka Website.command` di Mac. 
 - `/`: tombol ulasan Google dan QR langsung di bagian pertama, diikuti panduan singkat, pilihan menu, lokasi UPN, dan FAQ.
 - `/menu/`: 31 menu dengan pencarian, filter kategori, dan detail. Poster lengkap tersedia dalam bagian yang dapat dibuka setelah katalog.
 - `/beans/`: tempat katalog roastery beserta asal, proses, sangrai, rasa, berat, dan kanal beli bila tersedia.
-- `/cabang/`: cabang yang telah diterbitkan.
+- `/cabang/`: UPN Veteran Jakarta, Bidakara, dan Oil Centre, beserta lokasi roastery Palembang. Tombol ulasan dan QR saat ini tersedia untuk UPN.
 - `/ulasan/`: tautan ulasan dan unduhan QR per cabang.
 - `/tentang/`: pengantar Beskabean.
 - `/privasi/`: informasi privasi dan layanan pihak ketiga.

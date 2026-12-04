@@ -14,6 +14,12 @@
 - Garis bawah tautan dan label lokasi dihapus. Navbar memakai latar hangat saat hover dan latar lembut pada halaman aktif; fokus keyboard tetap terlihat.
 - Lima halaman diperiksa pada 320, 390, dan 1366 px. Hover desktop berubah tanpa garis bawah; jarak filter horizontal pada 320 px dirapikan.
 
+## Lokasi Bidakara dan Oil Centre
+
+- Dua tautan Maps pengguna berhasil mengarah ke Beskabean Coffee Bidakara 2 Jakarta dan Beskabean Oil Centre Jakarta (HTTP 200).
+- Data JSON dan fallback HTML memuat tiga cabang Jakarta. Tautan Maps sesuai pada lebar 320, 390, dan 1366 px; tidak ada overflow. Tampilan HP diperiksa melalui tangkapan layar.
+- Saat JSON diblokir, tiga kartu lokasi tetap tampil. Tombol ulasan utama dan QR tetap untuk UPN; lokasi baru hanya menampilkan Maps.
+
 ## Catatan pemeriksaan sebelumnya — 3 Desember 2026
 
 Catatan berikut merupakan riwayat versi sebelumnya; jumlah menu dan susunan navigasi terkini mengikuti pemeriksaan 4 Desember di atas.
